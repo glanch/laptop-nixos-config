@@ -1,5 +1,6 @@
 { pkgs, host, ... }:
 {
+  services.tailscale.enable = true;
   networking = {
     hostName = "${host}";
     networkmanager.enable = true;

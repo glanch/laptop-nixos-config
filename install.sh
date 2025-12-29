@@ -164,7 +164,7 @@ fi
 
 if [[ $DISABLE_VICINAE = "Yes" ]]; then
     echo -e "${INFO}Disabling Vicinae"
-    sed -i '/^    enable = true;$/c\    enable = false;' modules/home/vicinae/vicinae.nix
+    sed -i '/^    enable = true;$/c\    enable = false;' modules/home/vicinae.nix
     sed -i 's|^    \./vicinae/vicinae.nix|    # ./vicinae/vicinae.nix|' modules/home/default.nix
     sed -i '/^    "vicinae server &"$/c\    # "vicinae server &"' modules/home/hyprland/exec-once.nix
 
@@ -217,7 +217,7 @@ cp /etc/nixos/hardware-configuration.nix hosts/${HOST}/hardware-configuration.ni
 #------------------#
 
 echo -e "${INFO}Starting system build... this may take a while."
-sudo nixos-rebuild switch --flake .#${HOST}
+sudo nixos-rebuild switch --flake .#${HOST} --cores 8
 
 echo -e "${INFO}System build finished successfully"
 echo -e "${INFO}You can now reboot to apply the config"

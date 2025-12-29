@@ -24,5 +24,12 @@
     ## Level editor
     ldtk
     tiled
+
+    # Messenger
+    signal-desktop
+    whatsapp-electron
+
+    # Gaming
+
   ];
 }

@@ -30,5 +30,7 @@
     snes9x
     # cemu
     # dolphin-emu
+
+    prismlauncher
   ];
 }

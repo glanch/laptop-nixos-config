@@ -6,7 +6,7 @@ in
   imports = [ inputs.vicinae.homeManagerModules.default ];
 
   services.vicinae = {
-    enable = true;
+    enable = false;
     package = inputs.vicinae.packages.${system}.default;
 
     autoStart = true;

@@ -12,4 +12,5 @@
     };
   };
   hardware.enableRedistributableFirmware = true;
+  boot.binfmt.emulatedSystems = [ "aarch64-linux" ];
 }

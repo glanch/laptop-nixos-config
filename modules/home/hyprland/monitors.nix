@@ -1,7 +1,7 @@
 { pkgs, ... }:
 {
   wayland.windowManager.hyprland = {
-    settings.monitor = [ ",preferred,auto,auto" ];
+    settings.monitor = [ ",preferred,auto,1.2" ];
 
     extraConfig = ''
       # hyprlang noerror true

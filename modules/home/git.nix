@@ -6,7 +6,7 @@
     settings = {
       user = {
         name = "Frost-Phoenix ";
-        email = "67cyril6767@gmail.com";
+        email = "";
       };
 
       init.defaultBranch = "main";

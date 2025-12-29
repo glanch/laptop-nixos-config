@@ -2,7 +2,7 @@
 {
   wayland.windowManager.hyprland.settings = {
     input = {
-      kb_layout = "us,fr";
+      kb_layout = "de";
       kb_options = "grp:alt_caps_toggle";
       numlock_by_default = true;
       repeat_delay = 300;
@@ -18,8 +18,8 @@
     general = {
       "$mainMod" = "SUPER";
       layout = "dwindle";
-      gaps_in = 6;
-      gaps_out = 12;
+      gaps_in = 3;
+      gaps_out = 6;
       border_size = 2;
       "col.active_border" = "rgb(98971A) rgb(CC241D) 45deg";
       "col.inactive_border" = "0x00000000";
